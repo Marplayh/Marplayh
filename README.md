@@ -7,7 +7,7 @@
 
 **Fintech · Backend Architecture · Cloud · Artificial Intelligence**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcio-junior-05ba9a239/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%A1rcio-silva-05ba9a239/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marplayh)
 ![Open to Work](https://img.shields.io/badge/Open%20to-Opportunities-238636?style=for-the-badge)
 
